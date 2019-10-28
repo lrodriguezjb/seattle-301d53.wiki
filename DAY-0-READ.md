@@ -1,0 +1,1 @@
+Read about page responsiveness but still have to read.. Once I finish it I will update this page.
